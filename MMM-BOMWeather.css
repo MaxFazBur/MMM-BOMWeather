@@ -1,0 +1,41 @@
+/* MMM-BOMWeather.css
+   Replicates the layout styles from the built-in weather module
+   so this module looks identical to the standard weather display.
+*/
+
+/* Icon sizing — matches weather module */
+.MMM-BOMWeather .weathericon {
+  font-size: 75%;
+}
+
+.MMM-BOMWeather .humidity-icon {
+  padding-right: 4px;
+}
+
+/* Forecast table columns */
+.MMM-BOMWeather .day {
+  padding-left: 0;
+  padding-right: 25px;
+}
+
+.MMM-BOMWeather .weather-icon {
+  padding-right: 30px;
+  text-align: center;
+}
+
+.MMM-BOMWeather .min-temp {
+  padding-left: 20px;
+  padding-right: 0;
+}
+
+.MMM-BOMWeather .precipitation-prob {
+  padding-left: 20px;
+  padding-right: 0;
+}
+
+/* Current weather: icon + temp side by side */
+.MMM-BOMWeather .type-temp {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
